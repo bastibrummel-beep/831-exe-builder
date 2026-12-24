@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+dist_exe/
+build_tmp/
+*.spec
+*.exe
+*.db
+bot_config.json
+.env
